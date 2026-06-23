@@ -1,7 +1,7 @@
 import  { forwardRef, useCallback, useEffect, useImperativeHandle, useMemo, useState } from 'react';
 import { motion, AnimatePresence} from 'framer-motion';
 import type { TargetAndTransition, VariantLabels, Transition } from 'framer-motion';
-import './RotatingText.css';
+import './rotatingtext.css';
 
 function cn(...classes: any[]) {
   return classes.filter(Boolean).join(' ');
